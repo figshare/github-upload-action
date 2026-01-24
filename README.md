@@ -1,3 +1,8 @@
+# Inicia el agente en segundo plano
+eval "$(ssh-agent -s)"
+
+# Agrega tu llave privada
+ssh-add ~/.ssh/id_ed25519
 # Figshare upload GitHub Action
 
 ### Upload any files to your Figshare account from GitHub workflows via this Action.
